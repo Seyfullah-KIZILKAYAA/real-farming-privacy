@@ -1,19 +1,50 @@
 {
   "guncelleme": {
-    "en_son": "1.8.0",
+    "en_son": "1.9.0",
     "zorunlu_alt": "",
     "metin": {
-      "tr": "Yeni sürüm: işlerde ara ödeme (hakediş), toplu sözleşme, kariyeri başka haritaya taşıma, kilitli araçlara test sürüşü ve Başlangıç Paketi. Bazı telefonlarda oyunun kapanması da düzeltildi. Güncellemeyi Play Store'dan indir.",
-      "en": "New version: progress payments on jobs, bulk contracts, moving your career to another map, test drives for locked vehicles and the Starter Pack. Crashes on some phones are fixed too. Get the update on the Play Store.",
-      "ru": "Новая версия: промежуточные выплаты за работу, пакетные контракты, перенос карьеры на другую карту, тест-драйв закрытой техники и Стартовый набор. Также исправлены вылеты на некоторых телефонах. Обновитесь в Play Маркете.",
-      "es": "Nueva versión: pagos parciales en los trabajos, contratos por lotes, mover tu carrera a otro mapa, pruebas de conducción de vehículos bloqueados y el Pack de inicio. También se corrigen cierres en algunos teléfonos. Actualiza en Play Store.",
-      "pt": "Nova versão: pagamentos parciais nos trabalhos, contratos em lote, levar sua carreira para outro mapa, test drive de veículos bloqueados e o Pacote inicial. Também corrige o jogo fechando em alguns celulares. Atualize na Play Store.",
-      "de": "Neue Version: Abschlagszahlungen bei Aufträgen, Sammelverträge, Karriere auf eine andere Karte umziehen, Probefahrten mit gesperrten Fahrzeugen und das Starterpaket. Außerdem behobene Abstürze auf einigen Handys. Hol dir das Update im Play Store.",
-      "fr": "Nouvelle version : acomptes sur les contrats, contrats groupés, transfert de carrière sur une autre carte, essais des véhicules verrouillés et Pack de démarrage. Les plantages sur certains téléphones sont aussi corrigés. Mettez à jour sur le Play Store.",
-      "id": "Versi baru: pembayaran bertahap untuk pekerjaan, kontrak borongan, pindahkan karier ke peta lain, uji coba kendaraan terkunci, dan Paket Pemula. Juga memperbaiki game yang tertutup sendiri di beberapa ponsel. Perbarui di Play Store."
+      "tr": "Yeni sürüm: mağazada makineleri 3B inceleme, daha gerçekçi lastik, cam ve boya, yenilenen Ostrell 98, Ostrell 215 ve Stormvik H120, üçte birine inen kredi faizi ve yeni başlayanlara kısa ilk iş. Güncellemeyi Play Store'dan indir.",
+      "en": "New version: view machines in 3D in the shop, more realistic tyres, glass and paint, redesigned Ostrell 98, Ostrell 215 and Stormvik H120, loan interest cut to a third and a shorter first job for new players. Get the update on the Play Store.",
+      "ru": "Новая версия: просмотр техники в 3D в магазине, более реалистичные шины, стёкла и краска, обновлённые Ostrell 98, Ostrell 215 и Stormvik H120, проценты по кредиту втрое ниже и короткая первая работа для новичков. Обновитесь в Play Маркете.",
+      "es": "Nueva versión: mira las máquinas en 3D en la tienda, neumáticos, cristales y pintura más realistas, Ostrell 98, Ostrell 215 y Stormvik H120 renovados, intereses del préstamo reducidos a un tercio y un primer trabajo más corto para nuevos jugadores. Actualiza en Play Store.",
+      "pt": "Nova versão: veja as máquinas em 3D na loja, pneus, vidros e pintura mais realistas, Ostrell 98, Ostrell 215 e Stormvik H120 renovados, juros do empréstimo reduzidos a um terço e um primeiro trabalho mais curto para novos jogadores. Atualize na Play Store.",
+      "de": "Neue Version: Maschinen im Shop in 3D ansehen, realistischere Reifen, Scheiben und Lackierung, überarbeitete Ostrell 98, Ostrell 215 und Stormvik H120, nur noch ein Drittel der Kreditzinsen und ein kürzerer erster Auftrag für neue Spieler. Hol dir das Update im Play Store.",
+      "fr": "Nouvelle version : machines visibles en 3D dans le magasin, pneus, vitres et peinture plus réalistes, Ostrell 98, Ostrell 215 et Stormvik H120 redessinés, intérêts du prêt réduits au tiers et premier contrat plus court pour les nouveaux joueurs. Mettez à jour sur le Play Store.",
+      "id": "Versi baru: lihat mesin dalam 3D di toko, ban, kaca, dan cat yang lebih realistis, Ostrell 98, Ostrell 215, dan Stormvik H120 yang diperbarui, bunga pinjaman turun menjadi sepertiga, serta pekerjaan pertama yang lebih singkat untuk pemain baru. Perbarui di Play Store."
     }
   },
   "duyurular": [
+    {
+      "id": "2026-11-surum-190",
+      "baslik": {
+        "tr": "Yenilikler: makineleri 3B incele",
+        "en": "What's new: view machines in 3D",
+        "ru": "Новое: техника в 3D",
+        "es": "Novedades: mira las máquinas en 3D",
+        "pt": "Novidades: veja as máquinas em 3D",
+        "de": "Neu: Maschinen in 3D ansehen",
+        "fr": "Nouveautés : les machines en 3D",
+        "id": "Baru: lihat mesin dalam 3D"
+      },
+      "metin": {
+        "tr": "Mağazada 3B İNCELE'ye bas: aracı, ekipmanı ya da römorku parmağınla döndür, araçlarda ön ağırlık ve LED farları satın almadan önce üzerinde gör.\n\nLastikler, camlar ve boya daha gerçekçi. Ostrell 98, Ostrell 215 ve Stormvik H120 yeniden tasarlandı.\n\nKredi faizi üçte birine indi. Yeni başlayanların ilk işi artık kısa.\n\nİstersen kariyerine gerçek parayla oyun parası ekleyebilirsin (Mağaza → Kredi). Tamamen isteğe bağlı: faiz ve borç yok.\n\nHatırlatıcı bildirimleri telefonunun ayarlarından kapatabilirsin.",
+        "en": "Tap VIEW IN 3D in the shop: rotate a vehicle, implement or trailer with your finger, and preview front weights and LED lights on vehicles before you buy.\n\nTyres, glass and paint look more realistic. The Ostrell 98, Ostrell 215 and Stormvik H120 have been redesigned.\n\nLoan interest is cut to a third. New players now get a shorter first job.\n\nIf you like, you can add in-game money to your career with real money (Shop → Loan). Entirely optional: no interest, no debt.\n\nYou can turn off reminder notifications in your phone settings.",
+        "ru": "Нажмите «СМОТРЕТЬ В 3D» в магазине: вращайте технику, орудия и прицепы пальцем, а передние грузы и LED-фары можно примерить на машину до покупки.\n\nШины, стёкла и краска стали реалистичнее. Ostrell 98, Ostrell 215 и Stormvik H120 получили новый дизайн.\n\nПроценты по кредиту стали втрое ниже. Первая работа для новичков теперь короче.\n\nПри желании игровые деньги для карьеры можно купить за реальные (Магазин → Кредит). Это необязательно: без процентов и долгов.\n\nНапоминания можно отключить в настройках телефона.",
+        "es": "Pulsa VER EN 3D en la tienda: gira con el dedo un vehículo, apero o remolque y prueba en los vehículos los pesos delanteros y las luces LED antes de comprar.\n\nNeumáticos, cristales y pintura más realistas. Ostrell 98, Ostrell 215 y Stormvik H120 tienen nuevo diseño.\n\nLos intereses del préstamo bajan a un tercio. El primer trabajo de los nuevos jugadores es más corto.\n\nSi quieres, puedes añadir dinero del juego a tu carrera con dinero real (Tienda → Préstamo). Es opcional: sin intereses ni deudas.\n\nPuedes desactivar los recordatorios en los ajustes del teléfono.",
+        "pt": "Toque em VER EM 3D na loja: gire com o dedo um veículo, implemento ou reboque e veja nos veículos os pesos dianteiros e os faróis de LED antes de comprar.\n\nPneus, vidros e pintura mais realistas. Ostrell 98, Ostrell 215 e Stormvik H120 têm novo visual.\n\nOs juros do empréstimo caíram para um terço. O primeiro trabalho dos novos jogadores ficou mais curto.\n\nSe quiser, adicione dinheiro do jogo à sua carreira com dinheiro real (Loja → Empréstimo). É opcional: sem juros e sem dívida.\n\nVocê pode desativar os lembretes nas configurações do celular.",
+        "de": "Tippe im Shop auf IN 3D ANSEHEN: Drehe Fahrzeuge, Geräte und Anhänger mit dem Finger und sieh dir Frontgewichte und LED-Lichter vor dem Kauf am Fahrzeug an.\n\nReifen, Scheiben und Lack wirken realistischer. Ostrell 98, Ostrell 215 und Stormvik H120 wurden neu gestaltet.\n\nDie Kreditzinsen betragen nur noch ein Drittel. Der erste Auftrag für neue Spieler ist kürzer.\n\nWenn du möchtest, kannst du deiner Karriere mit Echtgeld Spielgeld hinzufügen (Shop → Kredit). Ganz freiwillig: keine Zinsen, keine Schulden.\n\nErinnerungen kannst du in den Handy-Einstellungen abschalten.",
+        "fr": "Touchez VOIR EN 3D dans le magasin : faites tourner véhicules, outils et remorques du doigt, et essayez masses avant et feux LED sur les véhicules avant l'achat.\n\nPneus, vitres et peinture plus réalistes. Les Ostrell 98, Ostrell 215 et Stormvik H120 ont un nouveau design.\n\nLes intérêts du prêt sont réduits au tiers. Le premier contrat des nouveaux joueurs est plus court.\n\nVous pouvez, si vous le souhaitez, ajouter de l'argent du jeu à votre carrière avec de l'argent réel (Magasin → Prêt). Facultatif : ni intérêts ni dette.\n\nLes rappels se désactivent dans les réglages du téléphone.",
+        "id": "Ketuk LIHAT 3D di toko: putar kendaraan, alat, atau trailer dengan jari, dan lihat pemberat depan serta lampu LED pada kendaraan sebelum membeli.\n\nBan, kaca, dan cat lebih realistis. Ostrell 98, Ostrell 215, dan Stormvik H120 tampil dengan desain baru.\n\nBunga pinjaman turun menjadi sepertiga. Pekerjaan pertama untuk pemain baru kini lebih singkat.\n\nJika mau, kamu bisa menambah uang game ke kariermu dengan uang asli (Toko → Pinjaman). Sepenuhnya opsional: tanpa bunga, tanpa utang.\n\nPengingat bisa dimatikan di pengaturan ponsel."
+      },
+      "dugme": {
+        "tr": "",
+        "en": ""
+      },
+      "url": "",
+      "min_surum": "1.9.0",
+      "max_surum": "",
+      "bitis": "2027-04-30"
+    },
     {
       "id": "2026-11-surum-180",
       "baslik": {
