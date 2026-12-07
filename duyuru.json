@@ -1,19 +1,50 @@
 {
   "guncelleme": {
-    "en_son": "1.9.0",
+    "en_son": "1.12.0",
     "zorunlu_alt": "",
     "metin": {
-      "tr": "Yeni sürüm: mağazada makineleri 3B inceleme, daha gerçekçi lastik, cam ve boya, yenilenen Ostrell 98, Ostrell 215 ve Stormvik H120, üçte birine inen kredi faizi ve yeni başlayanlara kısa ilk iş. Güncellemeyi Play Store'dan indir.",
-      "en": "New version: view machines in 3D in the shop, more realistic tyres, glass and paint, redesigned Ostrell 98, Ostrell 215 and Stormvik H120, loan interest cut to a third and a shorter first job for new players. Get the update on the Play Store.",
-      "ru": "Новая версия: просмотр техники в 3D в магазине, более реалистичные шины, стёкла и краска, обновлённые Ostrell 98, Ostrell 215 и Stormvik H120, проценты по кредиту втрое ниже и короткая первая работа для новичков. Обновитесь в Play Маркете.",
-      "es": "Nueva versión: mira las máquinas en 3D en la tienda, neumáticos, cristales y pintura más realistas, Ostrell 98, Ostrell 215 y Stormvik H120 renovados, intereses del préstamo reducidos a un tercio y un primer trabajo más corto para nuevos jugadores. Actualiza en Play Store.",
-      "pt": "Nova versão: veja as máquinas em 3D na loja, pneus, vidros e pintura mais realistas, Ostrell 98, Ostrell 215 e Stormvik H120 renovados, juros do empréstimo reduzidos a um terço e um primeiro trabalho mais curto para novos jogadores. Atualize na Play Store.",
-      "de": "Neue Version: Maschinen im Shop in 3D ansehen, realistischere Reifen, Scheiben und Lackierung, überarbeitete Ostrell 98, Ostrell 215 und Stormvik H120, nur noch ein Drittel der Kreditzinsen und ein kürzerer erster Auftrag für neue Spieler. Hol dir das Update im Play Store.",
-      "fr": "Nouvelle version : machines visibles en 3D dans le magasin, pneus, vitres et peinture plus réalistes, Ostrell 98, Ostrell 215 et Stormvik H120 redessinés, intérêts du prêt réduits au tiers et premier contrat plus court pour les nouveaux joueurs. Mettez à jour sur le Play Store.",
-      "id": "Versi baru: lihat mesin dalam 3D di toko, ban, kaca, dan cat yang lebih realistis, Ostrell 98, Ostrell 215, dan Stormvik H120 yang diperbarui, bunga pinjaman turun menjadi sepertiga, serta pekerjaan pertama yang lebih singkat untuk pemain baru. Perbarui di Play Store."
+      "tr": "Yeni sürüm: fabrikalar, peyzaj modu, kendi araziyi alıp satma ve daha gerçekçi direksiyon simidi. Güncellemeyi Play Store'dan indir.",
+      "en": "New version: factories, landscaping mode, buying and selling your own land and a more realistic steering wheel. Get the update on the Play Store.",
+      "ru": "Новая версия: фабрики, режим ландшафта, покупка и продажа своей земли и более реалистичный руль. Обновитесь в Play Маркете.",
+      "es": "Nueva versión: fábricas, modo paisajismo, compra y venta de tu propio terreno y un volante más realista. Actualiza en Play Store.",
+      "pt": "Nova versão: fábricas, modo paisagismo, compra e venda do seu próprio terreno e um volante mais realista. Atualize na Play Store.",
+      "de": "Neue Version: Fabriken, Geländemodus, eigenes Land kaufen und verkaufen und ein realistischeres Lenkrad. Hol dir das Update im Play Store.",
+      "fr": "Nouvelle version : usines, mode aménagement, achat et vente de votre propre terrain et un volant plus réaliste. Mettez à jour sur le Play Store.",
+      "id": "Versi baru: pabrik, mode lanskap, beli dan jual lahan sendiri, serta setir yang lebih realistis. Perbarui di Play Store."
     }
   },
   "duyurular": [
+    {
+      "id": "2026-12-surum-1120",
+      "baslik": {
+        "tr": "Yenilikler: fabrikalar ve kendi arazin",
+        "en": "What's new: factories and your own land",
+        "ru": "Новое: фабрики и своя земля",
+        "es": "Novedades: fábricas y tu propio terreno",
+        "pt": "Novidades: fábricas e seu próprio terreno",
+        "de": "Neu: Fabriken und dein eigenes Land",
+        "fr": "Nouveautés : usines et votre propre terrain",
+        "id": "Baru: pabrik dan lahanmu sendiri"
+      },
+      "metin": {
+        "tr": "Fabrikalar geldi: un değirmeni, yağ, şeker ve yem fabrikası ile fırını oyun parasıyla kur (Çiftlik → Fabrikalar). Ürününü römorkla fabrikanın önündeki ızgaraya boşalt, mamulü yükleme yerinden al ve alıcıya götür.\n\nPeyzaj modunda (Çiftlik → Peyzaj) binalarını parmağınla sürükleyerek taşı, yol döşe. Tarla alınca çevresindeki arazi de senin olur; Arazi sekmesinden ya da büyük haritadan arazi alıp satabilirsin.\n\nDireksiyon simidi daha gerçekçi: Ayarlar → Kontroller → Direksiyon → Simit.\n\nÖneri ve hata bildirimi: info@k-syntax.com",
+        "en": "Factories are here: build a flour mill, oil, sugar and feed factories and a bakery with in-game money (Farm → Factories). Tip your crop from a trailer onto the grate in front of the factory, load the product at the loading spot and take it to a buyer.\n\nIn landscaping mode (Farm → Landscaping) drag your buildings with your finger and lay roads. Buying a field also gives you the land around it; buy and sell land from the Land tab or the big map.\n\nThe steering wheel is more realistic: Settings → Controls → Steering → Wheel.\n\nSuggestions and bug reports: info@k-syntax.com",
+        "ru": "Появились фабрики: постройте мельницу, маслобойню, сахарный и комбикормовый заводы и пекарню за игровые деньги (Ферма → Фабрики). Выгрузите урожай из прицепа на решётку перед фабрикой, заберите продукцию на месте погрузки и отвезите покупателю.\n\nВ режиме ландшафта (Ферма → Ландшафт) перетаскивайте здания пальцем и прокладывайте дороги. Вместе с полем вам достаётся и земля вокруг него; землю можно покупать и продавать на вкладке «Земля» или на большой карте.\n\nРуль стал реалистичнее: Настройки → Управление → Руление → Руль.\n\nПредложения и сообщения об ошибках: info@k-syntax.com",
+        "es": "Llegan las fábricas: construye un molino de harina, fábricas de aceite, azúcar y pienso y una panadería con dinero del juego (Granja → Fábricas). Descarga tu cosecha del remolque en la rejilla frente a la fábrica, carga el producto en el punto de carga y llévalo a un comprador.\n\nEn el modo paisajismo (Granja → Paisajismo) arrastra tus edificios con el dedo y construye caminos. Al comprar un campo también obtienes el terreno que lo rodea; compra y vende terreno desde la pestaña Terreno o el mapa grande.\n\nEl volante es más realista: Ajustes → Controles → Dirección → Volante.\n\nSugerencias y errores: info@k-syntax.com",
+        "pt": "Chegaram as fábricas: construa um moinho de farinha, fábricas de óleo, açúcar e ração e uma padaria com dinheiro do jogo (Fazenda → Fábricas). Descarregue a colheita do reboque na grelha em frente à fábrica, carregue o produto no ponto de carga e leve a um comprador.\n\nNo modo paisagismo (Fazenda → Paisagismo) arraste seus prédios com o dedo e construa estradas. Ao comprar um campo, o terreno em volta também é seu; compre e venda terreno na aba Terreno ou no mapa grande.\n\nO volante ficou mais realista: Configurações → Controles → Direção → Volante.\n\nSugestões e erros: info@k-syntax.com",
+        "de": "Fabriken sind da: Baue mit Spielgeld eine Getreidemühle, Öl-, Zucker- und Futterfabrik und eine Bäckerei (Hof → Fabriken). Kippe deine Ernte vom Anhänger auf das Gitter vor der Fabrik, lade das Produkt an der Ladestelle und bring es zu einem Käufer.\n\nIm Geländemodus (Hof → Gelände) verschiebst du Gebäude mit dem Finger und baust Wege. Mit einem Feld gehört dir auch das Land drumherum; Land kaufst und verkaufst du im Reiter Land oder auf der großen Karte.\n\nDas Lenkrad ist realistischer: Einstellungen → Steuerung → Lenkung → Lenkrad.\n\nVorschläge und Fehlerberichte: info@k-syntax.com",
+        "fr": "Les usines arrivent : construisez un moulin à farine, des usines d'huile, de sucre et d'aliments pour bétail et une boulangerie avec l'argent du jeu (Ferme → Usines). Videz votre récolte de la remorque sur la grille devant l'usine, chargez le produit au point de chargement et livrez-le à un acheteur.\n\nEn mode aménagement (Ferme → Aménagement), déplacez vos bâtiments du doigt et tracez des chemins. Acheter un champ vous donne aussi le terrain autour ; achetez et vendez du terrain dans l'onglet Terrain ou sur la grande carte.\n\nLe volant est plus réaliste : Paramètres → Commandes → Direction → Volant.\n\nSuggestions et bugs : info@k-syntax.com",
+        "id": "Pabrik telah hadir: bangun penggilingan tepung, pabrik minyak, gula, dan pakan, serta toko roti dengan uang game (Pertanian → Pabrik). Tuang hasil panen dari trailer ke kisi di depan pabrik, muat produk di tempat muat, lalu bawa ke pembeli.\n\nDi mode lanskap (Pertanian → Lanskap) geser bangunan dengan jari dan bangun jalan. Membeli ladang juga memberimu lahan di sekitarnya; beli dan jual lahan dari tab Lahan atau peta besar.\n\nSetir kini lebih realistis: Pengaturan → Kontrol → Kemudi → Setir.\n\nSaran dan laporan bug: info@k-syntax.com"
+      },
+      "dugme": {
+        "tr": "",
+        "en": ""
+      },
+      "url": "",
+      "min_surum": "1.12.0",
+      "max_surum": "",
+      "bitis": "2027-05-31"
+    },
     {
       "id": "2026-11-surum-190",
       "baslik": {
@@ -89,14 +120,14 @@
         "id": "Game kini tersedia dalam 8 bahasa!"
       },
       "metin": {
-        "tr": "Rusça, İspanyolca, Portekizce, Almanca, Fransızca ve Endonezce eklendi; dili Ayarlar → Genel'den değiştirebilirsin.\n\nİşçiye verdiğin işlerde traktör önce tarlanın kenarını turlayıp sonra içini şerit şerit işliyor, dönüşleri tarla başında yapıyor. Traktörler artık ağaçların ve direklerin içinden geçmiyor.\n\nÖneri ve hata bildirimi için: k.syntax0@gmail.com",
-        "en": "Russian, Spanish, Portuguese, German, French and Indonesian have been added; change the language in Settings → General.\n\nWhen you hire a worker, the tractor now laps the field edge first and then works the inside strip by strip, turning on the headland. Tractors no longer drive through trees and poles.\n\nSuggestions and bug reports: k.syntax0@gmail.com",
-        "ru": "Добавлены русский, испанский, португальский, немецкий, французский и индонезийский; язык меняется в Настройки → Общие.\n\nРаботник теперь сначала объезжает край поля, затем обрабатывает его загонками и разворачивается на поворотной полосе. Тракторы больше не проезжают сквозь деревья и столбы.\n\nПредложения и сообщения об ошибках: k.syntax0@gmail.com",
-        "es": "Se han añadido ruso, español, portugués, alemán, francés e indonesio; cambia el idioma en Ajustes → General.\n\nCuando contratas a un trabajador, el tractor recorre primero el borde del campo y luego trabaja el interior por pasadas, girando en la cabecera. Los tractores ya no atraviesan árboles ni postes.\n\nSugerencias y errores: k.syntax0@gmail.com",
-        "pt": "Foram adicionados russo, espanhol, português, alemão, francês e indonésio; mude o idioma em Configurações → Geral.\n\nAo contratar um funcionário, o trator agora contorna primeiro a borda do campo e depois trabalha o interior em faixas, manobrando na cabeceira. Os tratores não atravessam mais árvores e postes.\n\nSugestões e erros: k.syntax0@gmail.com",
-        "de": "Neu: Russisch, Spanisch, Portugiesisch, Deutsch, Französisch und Indonesisch; die Sprache stellst du unter Einstellungen → Allgemein um.\n\nArbeiter fahren jetzt zuerst den Feldrand ab und bearbeiten dann das Innere Bahn für Bahn, gewendet wird im Vorgewende. Traktoren fahren nicht mehr durch Bäume und Masten.\n\nVorschläge und Fehlerberichte: k.syntax0@gmail.com",
-        "fr": "Ajout du russe, de l'espagnol, du portugais, de l'allemand, du français et de l'indonésien ; changez la langue dans Paramètres → Général.\n\nAvec un ouvrier, le tracteur fait d'abord le tour du champ puis travaille l'intérieur passage par passage, en tournant dans la fourrière. Les tracteurs ne traversent plus les arbres ni les poteaux.\n\nSuggestions et bugs : k.syntax0@gmail.com",
-        "id": "Bahasa Rusia, Spanyol, Portugis, Jerman, Prancis, dan Indonesia telah ditambahkan; ubah bahasa di Pengaturan → Umum.\n\nSaat menyewa pekerja, traktor kini mengitari tepi ladang dulu, lalu mengolah bagian dalam lajur demi lajur dan berputar di tepi ladang. Traktor tidak lagi menembus pohon dan tiang.\n\nSaran dan laporan bug: k.syntax0@gmail.com"
+        "tr": "Rusça, İspanyolca, Portekizce, Almanca, Fransızca ve Endonezce eklendi; dili Ayarlar → Genel'den değiştirebilirsin.\n\nİşçiye verdiğin işlerde traktör önce tarlanın kenarını turlayıp sonra içini şerit şerit işliyor, dönüşleri tarla başında yapıyor. Traktörler artık ağaçların ve direklerin içinden geçmiyor.\n\nÖneri ve hata bildirimi için: info@k-syntax.com",
+        "en": "Russian, Spanish, Portuguese, German, French and Indonesian have been added; change the language in Settings → General.\n\nWhen you hire a worker, the tractor now laps the field edge first and then works the inside strip by strip, turning on the headland. Tractors no longer drive through trees and poles.\n\nSuggestions and bug reports: info@k-syntax.com",
+        "ru": "Добавлены русский, испанский, португальский, немецкий, французский и индонезийский; язык меняется в Настройки → Общие.\n\nРаботник теперь сначала объезжает край поля, затем обрабатывает его загонками и разворачивается на поворотной полосе. Тракторы больше не проезжают сквозь деревья и столбы.\n\nПредложения и сообщения об ошибках: info@k-syntax.com",
+        "es": "Se han añadido ruso, español, portugués, alemán, francés e indonesio; cambia el idioma en Ajustes → General.\n\nCuando contratas a un trabajador, el tractor recorre primero el borde del campo y luego trabaja el interior por pasadas, girando en la cabecera. Los tractores ya no atraviesan árboles ni postes.\n\nSugerencias y errores: info@k-syntax.com",
+        "pt": "Foram adicionados russo, espanhol, português, alemão, francês e indonésio; mude o idioma em Configurações → Geral.\n\nAo contratar um funcionário, o trator agora contorna primeiro a borda do campo e depois trabalha o interior em faixas, manobrando na cabeceira. Os tratores não atravessam mais árvores e postes.\n\nSugestões e erros: info@k-syntax.com",
+        "de": "Neu: Russisch, Spanisch, Portugiesisch, Deutsch, Französisch und Indonesisch; die Sprache stellst du unter Einstellungen → Allgemein um.\n\nArbeiter fahren jetzt zuerst den Feldrand ab und bearbeiten dann das Innere Bahn für Bahn, gewendet wird im Vorgewende. Traktoren fahren nicht mehr durch Bäume und Masten.\n\nVorschläge und Fehlerberichte: info@k-syntax.com",
+        "fr": "Ajout du russe, de l'espagnol, du portugais, de l'allemand, du français et de l'indonésien ; changez la langue dans Paramètres → Général.\n\nAvec un ouvrier, le tracteur fait d'abord le tour du champ puis travaille l'intérieur passage par passage, en tournant dans la fourrière. Les tracteurs ne traversent plus les arbres ni les poteaux.\n\nSuggestions et bugs : info@k-syntax.com",
+        "id": "Bahasa Rusia, Spanyol, Portugis, Jerman, Prancis, dan Indonesia telah ditambahkan; ubah bahasa di Pengaturan → Umum.\n\nSaat menyewa pekerja, traktor kini mengitari tepi ladang dulu, lalu mengolah bagian dalam lajur demi lajur dan berputar di tepi ladang. Traktor tidak lagi menembus pohon dan tiang.\n\nSaran dan laporan bug: info@k-syntax.com"
       },
       "dugme": {
         "tr": "",
@@ -114,8 +145,8 @@
         "en": "Got an idea or found a bug?"
       },
       "metin": {
-        "tr": "Oyunda görmek istediğin bir özellik, eklenmesini istediğin bir araç ya da karşılaştığın bir hata varsa bize yaz: k.syntax0@gmail.com\n\nHata bildirirken ne yaptığını, hangi haritada ve hangi araçla olduğunu yazarsan (mümkünse ekran görüntüsüyle) çok daha hızlı düzeltebiliriz. Gelen her öneriyi okuyoruz; bildirilen hatalar sonraki güncellemelerde düzeltiliyor. Teşekkürler, iyi oyunlar!",
-        "en": "Is there a feature you would like to see, a vehicle you want added, or a bug you ran into? Write to us: k.syntax0@gmail.com\n\nWhen reporting a bug, tell us what you were doing, on which map and with which vehicle (with a screenshot if you can) so we can fix it much faster. We read every suggestion, and reported bugs are fixed in upcoming updates. Thanks, and enjoy the game!"
+        "tr": "Oyunda görmek istediğin bir özellik, eklenmesini istediğin bir araç ya da karşılaştığın bir hata varsa bize yaz: info@k-syntax.com\n\nHata bildirirken ne yaptığını, hangi haritada ve hangi araçla olduğunu yazarsan (mümkünse ekran görüntüsüyle) çok daha hızlı düzeltebiliriz. Gelen her öneriyi okuyoruz; bildirilen hatalar sonraki güncellemelerde düzeltiliyor. Teşekkürler, iyi oyunlar!",
+        "en": "Is there a feature you would like to see, a vehicle you want added, or a bug you ran into? Write to us: info@k-syntax.com\n\nWhen reporting a bug, tell us what you were doing, on which map and with which vehicle (with a screenshot if you can) so we can fix it much faster. We read every suggestion, and reported bugs are fixed in upcoming updates. Thanks, and enjoy the game!"
       },
       "dugme": {
         "tr": "",
