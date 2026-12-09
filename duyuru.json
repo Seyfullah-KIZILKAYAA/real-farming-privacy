@@ -1,16 +1,16 @@
 {
   "guncelleme": {
-    "en_son": "1.12.0",
+    "en_son": "1.12.1",
     "zorunlu_alt": "",
     "metin": {
-      "tr": "Yeni sürüm: fabrikalar, peyzaj modu, kendi araziyi alıp satma ve daha gerçekçi direksiyon simidi. Güncellemeyi Play Store'dan indir.",
-      "en": "New version: factories, landscaping mode, buying and selling your own land and a more realistic steering wheel. Get the update on the Play Store.",
-      "ru": "Новая версия: фабрики, режим ландшафта, покупка и продажа своей земли и более реалистичный руль. Обновитесь в Play Маркете.",
-      "es": "Nueva versión: fábricas, modo paisajismo, compra y venta de tu propio terreno y un volante más realista. Actualiza en Play Store.",
-      "pt": "Nova versão: fábricas, modo paisagismo, compra e venda do seu próprio terreno e um volante mais realista. Atualize na Play Store.",
-      "de": "Neue Version: Fabriken, Geländemodus, eigenes Land kaufen und verkaufen und ein realistischeres Lenkrad. Hol dir das Update im Play Store.",
-      "fr": "Nouvelle version : usines, mode aménagement, achat et vente de votre propre terrain et un volant plus réaliste. Mettez à jour sur le Play Store.",
-      "id": "Versi baru: pabrik, mode lanskap, beli dan jual lahan sendiri, serta setir yang lebih realistis. Perbarui di Play Store."
+      "tr": "Yeni sürüm: bazı telefonlarda oyun içi çökmeler düzeltildi; tekrar tekrar çöken cihazlar artık otomatik olarak daha uyumlu grafik kipine geçer. Güncellemeyi Play Store'dan indir.",
+      "en": "New version: fixed in-game crashes on some phones; devices that crash repeatedly now switch automatically to a more compatible graphics mode. Get the update on the Play Store.",
+      "ru": "Новая версия: исправлены вылеты в игре на некоторых телефонах; устройства с повторяющимися вылетами теперь автоматически переходят в более совместимый графический режим. Обновитесь в Play Маркете.",
+      "es": "Nueva versión: corregidos los cierres durante el juego en algunos teléfonos; los dispositivos que se cierran repetidamente pasan automáticamente a un modo gráfico más compatible. Actualiza en Play Store.",
+      "pt": "Nova versão: corrigidos travamentos durante o jogo em alguns celulares; aparelhos que travam repetidamente agora mudam automaticamente para um modo gráfico mais compatível. Atualize na Play Store.",
+      "de": "Neue Version: Abstürze im Spiel auf einigen Handys behoben; Geräte, die wiederholt abstürzen, wechseln jetzt automatisch in einen kompatibleren Grafikmodus. Hol dir das Update im Play Store.",
+      "fr": "Nouvelle version : plantages en jeu corrigés sur certains téléphones ; les appareils qui plantent à répétition passent désormais automatiquement à un mode graphique plus compatible. Mettez à jour sur le Play Store.",
+      "id": "Versi baru: crash dalam game di beberapa ponsel telah diperbaiki; perangkat yang berulang kali crash kini otomatis beralih ke mode grafis yang lebih kompatibel. Perbarui di Play Store."
     }
   },
   "duyurular": [
