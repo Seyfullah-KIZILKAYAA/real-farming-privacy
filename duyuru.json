@@ -1,16 +1,16 @@
 {
   "guncelleme": {
-    "en_son": "1.12.1",
+    "en_son": "1.12.2",
     "zorunlu_alt": "",
     "metin": {
-      "tr": "Yeni sürüm: bazı telefonlarda oyun içi çökmeler düzeltildi; tekrar tekrar çöken cihazlar artık otomatik olarak daha uyumlu grafik kipine geçer. Güncellemeyi Play Store'dan indir.",
-      "en": "New version: fixed in-game crashes on some phones; devices that crash repeatedly now switch automatically to a more compatible graphics mode. Get the update on the Play Store.",
-      "ru": "Новая версия: исправлены вылеты в игре на некоторых телефонах; устройства с повторяющимися вылетами теперь автоматически переходят в более совместимый графический режим. Обновитесь в Play Маркете.",
-      "es": "Nueva versión: corregidos los cierres durante el juego en algunos teléfonos; los dispositivos que se cierran repetidamente pasan automáticamente a un modo gráfico más compatible. Actualiza en Play Store.",
-      "pt": "Nova versão: corrigidos travamentos durante o jogo em alguns celulares; aparelhos que travam repetidamente agora mudam automaticamente para um modo gráfico mais compatível. Atualize na Play Store.",
-      "de": "Neue Version: Abstürze im Spiel auf einigen Handys behoben; Geräte, die wiederholt abstürzen, wechseln jetzt automatisch in einen kompatibleren Grafikmodus. Hol dir das Update im Play Store.",
-      "fr": "Nouvelle version : plantages en jeu corrigés sur certains téléphones ; les appareils qui plantent à répétition passent désormais automatiquement à un mode graphique plus compatible. Mettez à jour sur le Play Store.",
-      "id": "Versi baru: crash dalam game di beberapa ponsel telah diperbaiki; perangkat yang berulang kali crash kini otomatis beralih ke mode grafis yang lebih kompatibel. Perbarui di Play Store."
+      "tr": "Yeni sürüm: bazı telefonlarda tarlanın düz çimen gibi görünüp sürülmüş toprağın gizlenmesi düzeltildi; arka plana alınınca yaşanan çökme giderildi. Güncellemeyi Play Store'dan indir.",
+      "en": "New version: fixed fields looking like flat grass and hiding the plowed soil on some phones; fixed a crash when the game goes to the background. Get the update on the Play Store.",
+      "ru": "Новая версия: исправлено, что на некоторых телефонах поле выглядело как ровная трава и скрывало вспаханную землю; исправлен вылет при сворачивании игры. Обновитесь в Play Маркете.",
+      "es": "Nueva versión: corregido que en algunos teléfonos el campo pareciera césped plano y ocultara la tierra arada; corregido un cierre al pasar el juego a segundo plano. Actualiza en Play Store.",
+      "pt": "Nova versão: corrigido o campo que parecia grama plana e escondia a terra arada em alguns celulares; corrigido um travamento ao colocar o jogo em segundo plano. Atualize na Play Store.",
+      "de": "Neue Version: Behoben, dass Felder auf einigen Handys wie flaches Gras aussahen und den gepflügten Boden verdeckten; Absturz beim Wechsel in den Hintergrund behoben. Hol dir das Update im Play Store.",
+      "fr": "Nouvelle version : correction des champs qui ressemblaient à de l'herbe plate et cachaient la terre labourée sur certains téléphones ; correction d'un plantage lors du passage en arrière-plan. Mettez à jour sur le Play Store.",
+      "id": "Versi baru: memperbaiki ladang yang tampak seperti rumput datar dan menyembunyikan tanah yang dibajak di beberapa ponsel; memperbaiki crash saat game masuk ke latar belakang. Perbarui di Play Store."
     }
   },
   "duyurular": [
