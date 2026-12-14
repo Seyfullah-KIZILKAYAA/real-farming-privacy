@@ -1,19 +1,50 @@
 {
   "guncelleme": {
-    "en_son": "1.12.2",
+    "en_son": "1.13.0",
     "zorunlu_alt": "",
     "metin": {
-      "tr": "Yeni sürüm: bazı telefonlarda tarlanın düz çimen gibi görünüp sürülmüş toprağın gizlenmesi düzeltildi; arka plana alınınca yaşanan çökme giderildi. Güncellemeyi Play Store'dan indir.",
-      "en": "New version: fixed fields looking like flat grass and hiding the plowed soil on some phones; fixed a crash when the game goes to the background. Get the update on the Play Store.",
-      "ru": "Новая версия: исправлено, что на некоторых телефонах поле выглядело как ровная трава и скрывало вспаханную землю; исправлен вылет при сворачивании игры. Обновитесь в Play Маркете.",
-      "es": "Nueva versión: corregido que en algunos teléfonos el campo pareciera césped plano y ocultara la tierra arada; corregido un cierre al pasar el juego a segundo plano. Actualiza en Play Store.",
-      "pt": "Nova versão: corrigido o campo que parecia grama plana e escondia a terra arada em alguns celulares; corrigido um travamento ao colocar o jogo em segundo plano. Atualize na Play Store.",
-      "de": "Neue Version: Behoben, dass Felder auf einigen Handys wie flaches Gras aussahen und den gepflügten Boden verdeckten; Absturz beim Wechsel in den Hintergrund behoben. Hol dir das Update im Play Store.",
-      "fr": "Nouvelle version : correction des champs qui ressemblaient à de l'herbe plate et cachaient la terre labourée sur certains téléphones ; correction d'un plantage lors du passage en arrière-plan. Mettez à jour sur le Play Store.",
-      "id": "Versi baru: memperbaiki ladang yang tampak seperti rumput datar dan menyembunyikan tanah yang dibajak di beberapa ponsel; memperbaiki crash saat game masuk ke latar belakang. Perbarui di Play Store."
+      "tr": "Yeni sürüm: hayvancılık, ot ve silaj makineleri, tarla büyütme, motor gücü ve lastik seçenekleri; online oyun, ekim ve tarla kenarı hataları düzeltildi. Güncellemeyi Play Store'dan indir.",
+      "en": "New version: livestock, hay and silage machines, field enlarging, engine power and tyre options; fixes for online play, sowing and field edges. Get the update on the Play Store.",
+      "ru": "Новая версия: животноводство, техника для сена и силоса, расширение полей, мощность двигателя и выбор шин; исправлены ошибки сетевой игры, посева и краёв поля. Обновитесь в Play Маркете.",
+      "es": "Nueva versión: ganadería, máquinas de heno y ensilado, ampliación de campos, potencia del motor y neumáticos; corregidos errores del juego en línea, la siembra y los bordes del campo. Actualiza en Play Store.",
+      "pt": "Nova versão: pecuária, máquinas de feno e silagem, ampliação de campos, potência do motor e pneus; corrigidos erros no jogo online, no plantio e nas bordas do campo. Atualize na Play Store.",
+      "de": "Neue Version: Viehhaltung, Heu- und Silagemaschinen, Felder vergrößern, Motorleistung und Reifenwahl; Fehler im Online-Spiel, bei der Aussaat und am Feldrand behoben. Hol dir das Update im Play Store.",
+      "fr": "Nouvelle version : élevage, machines à foin et à ensilage, agrandissement des champs, puissance du moteur et choix des pneus ; corrections du jeu en ligne, des semis et des bords de champ. Mettez à jour sur le Play Store.",
+      "id": "Versi baru: peternakan, mesin jerami dan silase, perluasan ladang, tenaga mesin dan pilihan ban; perbaikan untuk game online, penanaman, dan tepi ladang. Perbarui di Play Store."
     }
   },
   "duyurular": [
+    {
+      "id": "2026-12-surum-1130",
+      "baslik": {
+        "tr": "Yenilikler: hayvancılık ve büyüyen tarlalar",
+        "en": "What's new: livestock and bigger fields",
+        "ru": "Новое: животноводство и большие поля",
+        "es": "Novedades: ganadería y campos más grandes",
+        "pt": "Novidades: pecuária e campos maiores",
+        "de": "Neu: Viehhaltung und größere Felder",
+        "fr": "Nouveautés : élevage et champs agrandis",
+        "id": "Baru: peternakan dan ladang lebih luas"
+      },
+      "metin": {
+        "tr": "Hayvancılık geldi: süt ya da besi ahırı kur (Çiftlik → Hayvancılık). Ot biç, balyala, silaj yap, yem karıştır, gübreyi tarlana serp. Hayvancılık şimdilik online oyunda kapalı.\n\nKendi tarlanı uygun kenarlarından büyüt: Çiftlik → Peyzaj → Tarla büyüt, sonra yeni şeridi sür.\n\nMağazadaki özelleştirme alanında motor gücünü artır, ince ya da balon lastik tak. Ayarlı kültivatörün enini 3, 5 ya da 7 m yap (ALET → EN).\n\nDüzeltildi: online oyunda gübre, tohum ve peyzaj arkadaşında da görünür; yeni ekilen tarla hemen olgunlaşmaz.\n\nÖneri ve hata bildirimi: info@k-syntax.com",
+        "en": "Livestock is here: build a dairy or beef barn (Farm → Livestock). Mow and bale hay, make silage, mix feed and spread manure on your fields. Livestock is not available in online play yet.\n\nEnlarge your own fields along suitable edges: Farm → Landscaping → Enlarge field, then plow the new strip.\n\nOn the shop's customizing pad, raise engine power and fit narrow or flotation tyres. Set the adjustable cultivator to 3, 5 or 7 m (TOOLS → WIDTH).\n\nFixed: fertiliser, seed and landscaping now show for friends online; newly sown fields no longer ripen at once.\n\nSuggestions and bug reports: info@k-syntax.com",
+        "ru": "Появилось животноводство: постройте молочную или откормочную ферму (Ферма → Животноводство). Косите и прессуйте сено, готовьте силос и корм, вносите навоз. В сетевой игре пока недоступно.\n\nРасширяйте свои поля с подходящих краёв: Ферма → Ландшафт → Расширить поле, затем вспашите новую полосу.\n\nНа площадке настройки у магазина увеличьте мощность двигателя и поставьте узкие или широкие шины. Ширина регулируемого культиватора: 3, 5 или 7 м (ОРУДИЯ → ШИРИНА).\n\nИсправлено: удобрения, семена и ландшафт видны друзьям по сети; засеянное поле не созревает сразу.\n\nПредложения и ошибки: info@k-syntax.com",
+        "es": "Llega la ganadería: construye un establo lechero o de engorde (Granja → Ganadería). Siega y empaca heno, haz ensilado, mezcla pienso y esparce estiércol. Aún no está disponible en el juego en línea.\n\nAmplía tus campos por los bordes adecuados: Granja → Paisajismo → Ampliar campo, y luego ara la nueva franja.\n\nEn la zona de personalización de la tienda, aumenta la potencia y monta neumáticos estrechos o de flotación. Ajusta el cultivador a 3, 5 o 7 m (HERRAM. → ANCHO).\n\nCorregido: abono, semillas y paisajismo se ven también en línea; lo recién sembrado ya no madura al instante.\n\nSugerencias y errores: info@k-syntax.com",
+        "pt": "Chegou a pecuária: construa um estábulo leiteiro ou de engorda (Fazenda → Pecuária). Corte e enfarde feno, faça silagem, misture ração e espalhe esterco. Ainda não disponível no jogo online.\n\nAmplie seus campos pelas bordas adequadas: Fazenda → Paisagismo → Ampliar campo, depois are a nova faixa.\n\nNa área de personalização da loja, aumente a potência e monte pneus estreitos ou de flutuação. Ajuste o cultivador para 3, 5 ou 7 m (FERRAM. → LARGURA).\n\nCorrigido: adubo, sementes e paisagismo aparecem para os amigos online; campos recém-plantados não amadurecem na hora.\n\nSugestões e erros: info@k-syntax.com",
+        "de": "Viehhaltung ist da: Baue einen Milchvieh- oder Maststall (Hof → Viehhaltung). Mähe und presse Heu, mach Silage, mische Futter und bring Mist aus. Im Online-Spiel noch nicht verfügbar.\n\nVergrößere eigene Felder an geeigneten Rändern: Hof → Gelände → Feld vergrößern, dann den neuen Streifen pflügen.\n\nAuf dem Anpassungsplatz am Shop gibt es mehr Motorleistung und schmale oder breite Reifen. Den verstellbaren Grubber stellst du auf 3, 5 oder 7 m (WERKZ. → BREITE).\n\nBehoben: Dünger, Saatgut und Gelände sind online auch für Freunde sichtbar; frisch gesäte Felder reifen nicht mehr sofort.\n\nVorschläge und Fehler: info@k-syntax.com",
+        "fr": "L'élevage arrive : construisez une étable laitière ou d'engraissement (Ferme → Élevage). Fauchez et pressez le foin, ensilez, mélangez l'aliment et épandez le fumier. Pas encore disponible en ligne.\n\nAgrandissez vos champs par les bords adaptés : Ferme → Aménagement → Agrandir champ, puis labourez la nouvelle bande.\n\nSur l'aire de personnalisation du magasin, augmentez la puissance et montez des pneus étroits ou basse pression. Réglez le cultivateur sur 3, 5 ou 7 m (OUTILS → LARGEUR).\n\nCorrigé : engrais, semences et aménagement visibles en ligne par vos amis ; un champ semé ne mûrit plus aussitôt.\n\nSuggestions et bugs : info@k-syntax.com",
+        "id": "Peternakan hadir: bangun kandang sapi perah atau penggemukan (Pertanian → Peternakan). Potong dan bal rumput, buat silase, campur pakan, dan sebarkan pupuk kandang. Belum tersedia di game online.\n\nPerluas ladangmu dari tepi yang sesuai: Pertanian → Lanskap → Perluas ladang, lalu bajak lajur barunya.\n\nDi area kustomisasi toko, tambah tenaga mesin dan pasang ban sempit atau lebar. Atur lebar kultivator ke 3, 5, atau 7 m (ALAT → LEBAR).\n\nDiperbaiki: pupuk, benih, dan lanskap kini terlihat oleh teman online; ladang yang baru ditanam tidak langsung matang.\n\nSaran dan laporan bug: info@k-syntax.com"
+      },
+      "dugme": {
+        "tr": "",
+        "en": ""
+      },
+      "url": "",
+      "min_surum": "1.13.0",
+      "max_surum": "",
+      "bitis": "2027-06-30"
+    },
     {
       "id": "2026-12-surum-1120",
       "baslik": {
