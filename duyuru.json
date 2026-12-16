@@ -15,6 +15,34 @@
   },
   "duyurular": [
     {
+      "id": "2026-12-surum-1140",
+      "baslik": {
+        "tr": "Yenilikler: gerçekçi pulluk ve yeni makineler",
+        "en": "What's new: realistic ploughing and new machines",
+        "ru": "Новое: реалистичная вспашка и новая техника",
+        "es": "Novedades: arado realista y nuevas máquinas",
+        "pt": "Novidades: aração realista e novas máquinas",
+        "de": "Neu: realistisches Pflügen und neue Maschinen",
+        "fr": "Nouveautés : labour réaliste et nouvelles machines",
+        "id": "Baru: membajak realistis dan mesin baru"
+      },
+      "metin": {
+        "tr": "Pulluk artık dilimi yana atar: arkasında açık karık ve sırt kalır. Karıkta traktörün kendi kendine dönmesi düzeltildi; sürüşteki otomatik yardımlar kaldırıldı. Patinajda aleti kaldır, ÇİFT ÇEKER ve DİF KİLİDİ'ni sen aç.\n\nHafif traktörde ön aks boşalınca ipucu çıkar: ön ağırlığı mağazanın özelleştirme alanında tak.\n\nYeni: Stormvik 520, Harvane 140, IP-30, GD-5, HE-12. Delta ve Dağlık haritalarda yeni tarlalar. Özelleştirme 3B önizlemeli, mağaza yeni düzende.\n\nAna menüde Hata bildir düğmesi. El freni hareket halinde de durdurur.\n\nÖneri ve hata bildirimi: info@k-syntax.com",
+        "en": "The plough now throws the slice aside, leaving an open furrow and a ridge behind it. Fixed the tractor turning by itself in the furrow; driving automations were removed. When wheels slip, raise the implement and switch on 4WD and DIFF LOCK yourself.\n\nOn a light tractor a hint appears when the front axle gets light: fit front weights on the shop's customization pad.\n\nNew: Stormvik 520, Harvane 140, IP-30, GD-5, HE-12. New fields on the Delta and Mountains maps. Customizing with 3D preview, new shop layout.\n\nReport a bug button in the main menu. The handbrake now stops a moving vehicle.\n\nSuggestions and bug reports: info@k-syntax.com",
+        "ru": "Плуг теперь отваливает пласт в сторону: позади остаются открытая борозда и гребень. Исправлен самопроизвольный поворот трактора в борозде; автоматические помощники вождения убраны. При буксовании поднимите орудие и сами включите 4WD и БЛОК. ДИФФ.\n\nЕсли у лёгкого трактора разгружается передняя ось, появится подсказка: установите передние грузы на площадке настройки у магазина.\n\nНовое: Stormvik 520, Harvane 140, IP-30, GD-5, HE-12. Новые поля на картах Дельта и Горы. Настройка с 3D-просмотром, новый вид магазина.\n\nКнопка «Сообщить об ошибке» в главном меню. Ручной тормоз теперь останавливает и движущуюся машину.\n\nПредложения и ошибки: info@k-syntax.com",
+        "es": "El arado ahora vuelca la tierra a un lado y deja un surco abierto y un caballón. Corregido el tractor que giraba solo en el surco; se quitaron las ayudas automáticas de conducción. Si patinas, sube el apero y activa tú 4WD y BLOQ. DIF.\n\nEn un tractor ligero aparece un aviso cuando el eje delantero se descarga: pon contrapesos en la zona de personalización de la tienda.\n\nNuevo: Stormvik 520, Harvane 140, IP-30, GD-5, HE-12. Nuevos campos en los mapas Delta y Montañas. Personalización con vista 3D y nueva tienda.\n\nBotón Informar de un error en el menú principal. El freno de mano ahora detiene un vehículo en marcha.\n\nSugerencias y errores: info@k-syntax.com",
+        "pt": "O arado agora tomba a leiva para o lado, deixando um sulco aberto e uma crista. Corrigido o trator que girava sozinho no sulco; as ajudas automáticas de condução foram removidas. Se patinar, levante o implemento e ligue você mesmo 4WD e BLOQ. DIF.\n\nNum trator leve aparece uma dica quando o eixo dianteiro fica leve: coloque contrapesos na área de personalização da loja.\n\nNovo: Stormvik 520, Harvane 140, IP-30, GD-5, HE-12. Novos campos nos mapas Delta e Montanhas. Personalização com prévia 3D e nova loja.\n\nBotão Relatar um erro no menu principal. O freio de mão agora para um veículo em movimento.\n\nSugestões e erros: info@k-syntax.com",
+        "de": "Der Pflug wirft die Scholle jetzt zur Seite: dahinter bleiben eine offene Furche und ein Kamm. Behoben: der Traktor drehte sich in der Furche von selbst; die automatischen Fahrhilfen wurden entfernt. Bei Schlupf das Gerät heben und 4WD und DIFF.-SPERRE selbst einschalten.\n\nBeim leichten Traktor erscheint ein Hinweis, wenn die Vorderachse leicht wird: Frontgewichte am Anpassungsplatz beim Shop anbauen.\n\nNeu: Stormvik 520, Harvane 140, IP-30, GD-5, HE-12. Neue Felder auf den Karten Delta und Berge. Anpassung mit 3D-Vorschau, neuer Shop.\n\nKnopf Fehler melden im Hauptmenü. Die Handbremse stoppt jetzt auch ein fahrendes Fahrzeug.\n\nVorschläge und Fehler: info@k-syntax.com",
+        "fr": "La charrue retourne maintenant la bande sur le côté : il reste une raie ouverte et un billon. Corrigé : le tracteur tournait seul dans la raie ; les aides automatiques de conduite sont retirées. En cas de patinage, relevez l'outil et activez vous-même 4RM et BLOC. DIFF.\n\nSi l'essieu avant d'un tracteur léger s'allège, un conseil s'affiche : montez des masses avant (magasin, zone de personnalisation).\n\nNouveau : Stormvik 520, Harvane 140, IP-30, GD-5, HE-12. Nouveaux champs sur Delta et Montagnes. Aperçu 3D en personnalisation, nouvelle boutique.\n\nBouton Signaler un bug au menu principal. Le frein à main arrête un véhicule en marche.\n\nIdées et bugs : info@k-syntax.com",
+        "id": "Bajak kini melempar tanah ke samping: di belakangnya tersisa alur terbuka dan punggungan. Traktor yang berbelok sendiri di alur sudah diperbaiki; bantuan mengemudi otomatis dihapus. Saat roda selip, angkat alat lalu nyalakan sendiri 4WD dan KUNCI DIFF.\n\nPada traktor ringan muncul petunjuk saat gandar depan ringan: pasang pemberat depan di area kustomisasi toko.\n\nBaru: Stormvik 520, Harvane 140, IP-30, GD-5, HE-12. Ladang baru di peta Delta dan Pegunungan. Kustomisasi dengan pratinjau 3D, tampilan toko baru.\n\nTombol Laporkan bug di menu utama. Rem tangan kini juga menghentikan kendaraan yang berjalan.\n\nSaran dan laporan bug: info@k-syntax.com"
+      },
+      "dugme": {},
+      "url": "",
+      "min_surum": "1.14.0",
+      "max_surum": "",
+      "bitis": "2027-06-30"
+    },
+    {
       "id": "2026-12-surum-1130",
       "baslik": {
         "tr": "Yenilikler: hayvancılık ve büyüyen tarlalar",
