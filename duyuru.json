@@ -1,16 +1,16 @@
 {
   "guncelleme": {
-    "en_son": "1.13.0",
+    "en_son": "1.14.0",
     "zorunlu_alt": "",
     "metin": {
-      "tr": "Yeni sürüm: hayvancılık, ot ve silaj makineleri, tarla büyütme, motor gücü ve lastik seçenekleri; online oyun, ekim ve tarla kenarı hataları düzeltildi. Güncellemeyi Play Store'dan indir.",
-      "en": "New version: livestock, hay and silage machines, field enlarging, engine power and tyre options; fixes for online play, sowing and field edges. Get the update on the Play Store.",
-      "ru": "Новая версия: животноводство, техника для сена и силоса, расширение полей, мощность двигателя и выбор шин; исправлены ошибки сетевой игры, посева и краёв поля. Обновитесь в Play Маркете.",
-      "es": "Nueva versión: ganadería, máquinas de heno y ensilado, ampliación de campos, potencia del motor y neumáticos; corregidos errores del juego en línea, la siembra y los bordes del campo. Actualiza en Play Store.",
-      "pt": "Nova versão: pecuária, máquinas de feno e silagem, ampliação de campos, potência do motor e pneus; corrigidos erros no jogo online, no plantio e nas bordas do campo. Atualize na Play Store.",
-      "de": "Neue Version: Viehhaltung, Heu- und Silagemaschinen, Felder vergrößern, Motorleistung und Reifenwahl; Fehler im Online-Spiel, bei der Aussaat und am Feldrand behoben. Hol dir das Update im Play Store.",
-      "fr": "Nouvelle version : élevage, machines à foin et à ensilage, agrandissement des champs, puissance du moteur et choix des pneus ; corrections du jeu en ligne, des semis et des bords de champ. Mettez à jour sur le Play Store.",
-      "id": "Versi baru: peternakan, mesin jerami dan silase, perluasan ladang, tenaga mesin dan pilihan ban; perbaikan untuk game online, penanaman, dan tepi ladang. Perbarui di Play Store."
+      "tr": "Yeni sürüm: gerçekçi pulluk ve açık karık, karıkta traktörün kendi kendine dönmesi düzeltildi, yeni traktörler ve aletler, Delta ve Dağlık'ta yeni tarlalar. Güncellemeyi Play Store'dan indir.",
+      "en": "New version: realistic ploughing with an open furrow, fixed the tractor turning by itself in the furrow, new tractors and implements, new fields on Delta and Mountains. Get the update on the Play Store.",
+      "ru": "Новая версия: реалистичная вспашка с открытой бороздой, исправлен самопроизвольный поворот трактора в борозде, новые тракторы и орудия, новые поля на картах Дельта и Горы. Обновитесь в Play Маркете.",
+      "es": "Nueva versión: arado realista con surco abierto, corregido el tractor que giraba solo en el surco, nuevos tractores y aperos, nuevos campos en Delta y Montañas. Actualiza en Play Store.",
+      "pt": "Nova versão: aração realista com sulco aberto, corrigido o trator que girava sozinho no sulco, novos tratores e implementos, novos campos em Delta e Montanhas. Atualize na Play Store.",
+      "de": "Neue Version: realistisches Pflügen mit offener Furche, Traktor dreht sich in der Furche nicht mehr von selbst, neue Traktoren und Geräte, neue Felder auf Delta und Berge. Update im Play Store holen.",
+      "fr": "Nouvelle version : labour réaliste avec raie ouverte, le tracteur ne tourne plus seul dans la raie, nouveaux tracteurs et outils, nouveaux champs sur Delta et Montagnes. Mettez à jour sur le Play Store.",
+      "id": "Versi baru: membajak realistis dengan alur terbuka, traktor tidak lagi berbelok sendiri di alur, traktor dan alat baru, ladang baru di Delta dan Pegunungan. Perbarui di Play Store."
     }
   },
   "duyurular": [
