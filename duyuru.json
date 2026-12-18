@@ -1,16 +1,16 @@
 {
   "guncelleme": {
-    "en_son": "1.14.1",
+    "en_son": "1.14.2",
     "zorunlu_alt": "",
     "metin": {
-      "tr": "Yeni sürüm 1.14.1: daha kararlı ve hızlı açılış, mağazada paketlerin içindekiler. Ayrıca gerçekçi pulluk ve açık karık, yeni traktörler ve aletler. Güncellemeyi Play Store'dan indir.",
-      "en": "New version 1.14.1: more stable, faster start-up, and bundle contents in the shop. Plus realistic ploughing with an open furrow, new tractors and implements. Get the update on the Play Store.",
-      "ru": "Новая версия 1.14.1: стабильнее и быстрее запуск, состав наборов в магазине. А также реалистичная вспашка с открытой бороздой, новые тракторы и орудия. Обновитесь в Play Маркете.",
-      "es": "Nueva versión 1.14.1: más estable, inicio más rápido y contenido de los paquetes en la tienda. Además, arado realista con surco abierto, nuevos tractores y aperos. Actualiza en Play Store.",
-      "pt": "Nova versão 1.14.1: mais estável, abertura mais rápida e conteúdo dos pacotes na loja. Além disso, aração realista com sulco aberto, novos tratores e implementos. Atualize na Play Store.",
-      "de": "Neue Version 1.14.1: stabiler, schnellerer Start und Paketinhalte im Shop. Dazu realistisches Pflügen mit offener Furche, neue Traktoren und Geräte. Update im Play Store holen.",
-      "fr": "Nouvelle version 1.14.1 : plus stable, démarrage plus rapide et contenu des packs dans le magasin. Et aussi labour réaliste avec raie ouverte, nouveaux tracteurs et outils. Mettez à jour sur le Play Store.",
-      "id": "Versi baru 1.14.1: lebih stabil, pembukaan lebih cepat, dan isi paket di toko. Juga pembajakan realistis dengan alur terbuka, traktor dan alat baru. Perbarui di Play Store."
+      "tr": "Yeni sürüm 1.14.2: bazı telefonlarda siyah, beyaz ya da dokusuz görünen tarlalar düzeltildi. Ayrıca gerçekçi pulluk ve açık karık, yeni traktörler ve aletler. Güncellemeyi Play Store'dan indir.",
+      "en": "New version 1.14.2: fixes fields that looked black, white or untextured on some phones. Plus realistic ploughing with an open furrow, new tractors and implements. Get the update on the Play Store.",
+      "ru": "Новая версия 1.14.2: исправлены чёрные, белые и бестекстурные поля на некоторых телефонах. А также реалистичная вспашка с открытой бороздой, новые тракторы и орудия. Обновитесь в Play Маркете.",
+      "es": "Nueva versión 1.14.2: corrige los campos que se veían negros, blancos o sin textura en algunos teléfonos. Además, arado realista con surco abierto, nuevos tractores y aperos. Actualiza en Play Store.",
+      "pt": "Nova versão 1.14.2: corrige campos que apareciam pretos, brancos ou sem textura em alguns celulares. Além disso, aração realista com sulco aberto, novos tratores e implementos. Atualize na Play Store.",
+      "de": "Neue Version 1.14.2: behebt schwarze, weiße oder texturlose Felder auf manchen Handys. Dazu realistisches Pflügen mit offener Furche, neue Traktoren und Geräte. Update im Play Store holen.",
+      "fr": "Nouvelle version 1.14.2 : corrige les champs noirs, blancs ou sans texture sur certains téléphones. Et aussi labour réaliste avec raie ouverte, nouveaux tracteurs et outils. Mettez à jour sur le Play Store.",
+      "id": "Versi baru 1.14.2: memperbaiki ladang yang tampak hitam, putih, atau tanpa tekstur di beberapa ponsel. Juga pembajakan realistis dengan alur terbuka, traktor dan alat baru. Perbarui di Play Store."
     }
   },
   "duyurular": [
